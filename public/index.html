@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="brain" content="__NONCE__">
+<title>Brain · Project memory</title>
+<link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body class="gate">
+<aside>
+  <div class="brand">
+    <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="currentColor">
+      <path d="M2 9 16 1 30 9 16 17Z M2 14 5.6 12 16 18 26.4 12 30 14 16 22Z M2 20 5.6 18 16 24 26.4 18 30 20 16 28Z"/>
+    </svg>Brain<span>Project memory</span>
+  </div>
+  <small>WORKSPACE</small>
+  <nav aria-label="Workspace"></nav>
+  <button id="lock-workspace" hidden>Lock dashboard</button>
+</aside>
+<main>
+  <header><span id="space">Project</span><div><span id="status" role="status">Checking</span>
+  <button id="refresh">Refresh</button></div></header>
+  <article><div id="title"></div><div id="notice" role="status"></div><section id="page" aria-live="polite">Checking local access…</section></article>
+</main>
+<dialog aria-labelledby="record-title"><button id="close">Close</button><h2 id="record-title">Record details</h2><div id="details"></div></dialog>
+</body></html>

@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+*.pem
+*.key
+*.zip
+coverage/
+.DS_Store
+.brain/
+*.local
