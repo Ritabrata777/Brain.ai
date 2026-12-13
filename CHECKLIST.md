@@ -1,25 +1,24 @@
-# Studio1 PS 05 submission checks
+# Integration checklist
 
-## Implemented and checked offline
+Use this checklist after [setting up a team space](GUIDE.md). Run `npm test` first. The offline suite uses a simulated transport, so verify the live connections separately.
 
-* [x] Local Node service, no runtime packages, .env template and ignored secrets
-* [x] Scoped key guard, project mismatch rejection and review gate tested with test transport
-* [x] Briefing, semantic lookup, structured records and correction paths
-* [x] Failed attempts, evidence, successful fixes, outdated and unverified status
-* [x] Required handoff fields, fresh client replay and measured scripted comparisons
-* [x] CLI onboarding aliases and dashboard access tests
-* [x] Architecture, team setup and timed demo script
+## Access and review
 
-## Required before judging
+- [ ] Issue a limited key per teammate and confirm that access to another project is denied.
+- [ ] Enable human review in the team space and verify that a draft skill stays unavailable until approved.
+- [ ] Follow the [live test instructions](GUIDE.md#testing-and-operation) in a disposable `test_` space. Confirm the test passed and restore the project configuration.
 
-* [ ] Issue separate limited credentials. Confirm a different project is denied by Geniffy.
-* [ ] Enable review in the team space. Verify a draft is withheld until engineer approval.
-* [ ] Run npm run live with BRAIN_LIVE=1 in a disposable test_ space and capture sanitized evidence.
-* [ ] Verify plugin briefing, unique write and cross tool retrieval in Claude Code.
-* [ ] Repeat in Cursor.
-* [ ] Repeat in Codex.
-* [ ] Repeat in OpenCode.
-* [ ] Verify dashboard layout in desktop and mobile browsers with real records.
-* [ ] Rehearse two fresh tools with a new run ID, record actual results and check handoff visibility.
-* [ ] State benchmark scope and missing token counts. Remove any sensitive screen content.
-* [ ] Confirm source archive excludes credentials. Submit the source, walkthrough and verified evidence.
+## Shared memory
+
+For each tool, request a briefing, save a unique harmless marker, and retrieve it in another tool after indexing. Verify the source and repeat in reverse.
+
+- [ ] Claude Code
+- [ ] Cursor
+- [ ] Codex
+- [ ] OpenCode
+
+## Dashboard and handoffs
+
+- [ ] Check the dashboard on desktop and mobile layouts with real project records.
+- [ ] Run the [cart regression walkthrough](DEMO.md) with a fresh ID and verify both handoffs.
+- [ ] Check that any evidence you share excludes credentials, dashboard codes, and personal data.
